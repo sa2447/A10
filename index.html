@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<body>
+        <h2>Cookie Test</h2>
+        <br>
+
+        <p>Name a type of cookie</p>
+        <input type ="text" id="c_type">
+        <button onclick="Cookiesubmit()">Submit!</button>
+
+        <br>
+        <p>Click to reveal cookie</p>
+        <p id = "c_reveal"></p>
+        <button onclick="Cookiereveal()">Reveal</button>
+
+
+
+    <script>
+        function Cookiesubmit()
+        {
+            document.cookie = document.getElementById('c_type').value;
+        }
+
+        function Cookiereveal()
+        {
+            document.getElementById("c_reveal").innerHTML = document.cookie;
+
+        }
+
+
+    </script>
+</body>
+</html>
