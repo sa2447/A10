@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"> 
+
+
 <body>
         <h2>Cookie Test</h2>
-        <br>
 
         <p>Name a type of cookie</p>
         <input type ="text" id="c_type">
@@ -16,6 +17,8 @@
 
 
     <script>
+        var allowCookies = confirm("Do you want to allow cookies");
+
         function Cookiesubmit()
         {
             document.cookie = document.getElementById('c_type').value;
@@ -27,7 +30,11 @@
 
         }
 
-
     </script>
 </body>
+
+<footer>
+		<p>&copy; Scott Armstrong-McIntosh 11/18/2025</p>
+</footer>
+
 </html>
